@@ -1,0 +1,10 @@
+<?php
+SESSION_satart();
+$usuario=$_SESSION["user"]??"invitado";
+tareas=$_SESSION["tarea"] ?? [];
+$Cantidad=count(tareas);
+echo"bienvenido\n". $usuario."\ntienes\n".$Cantidad."\ntareas\n";
+if(!empty($tareas)){
+foreach($tareas as tarea)){
+echo"-".htmlspecialchars($tareas)."\n";
+?>
